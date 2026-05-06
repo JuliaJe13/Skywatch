@@ -1,0 +1,11 @@
+### Health Check
+GET http://localhost:8080/api/health
+
+### Alle TrackedObjects
+GET http://localhost:8080/api/tracked-objects
+
+### TrackedObject by ID
+GET http://localhost:8080/api/tracked-objects/2
+
+### Nur gefährliche Objekte
+GET http://localhost:8080/api/tracked-objects/hazardous
