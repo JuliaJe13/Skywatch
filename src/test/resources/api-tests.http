@@ -5,7 +5,34 @@ GET http://localhost:8080/api/health
 GET http://localhost:8080/api/tracked-objects
 
 ### TrackedObject by ID
-GET http://localhost:8080/api/tracked-objects/2
+GET http://localhost:8080/api/tracked-objects/1
 
 ### Nur gefährliche Objekte
 GET http://localhost:8080/api/tracked-objects/hazardous
+
+### POST request to create new object
+POST localhost:8080/api/tracked-objects
+Content-Type: application/json
+
+{
+  "name": "12345 Test",
+  "estimatedDiameterKm": 0.998,
+  "potentiallyHazardous": true,
+  "closeApproachDate": "2032-12-24",
+  "missDistanceKm": 3100000.0
+}
+
+### PUT request to update existing object
+PUT localhost:8080/api/tracked-objects/1
+Content-Type: application/json
+
+{
+  "name": "Test2 12345",
+  "estimatedDiameterKm": 0.998,
+  "potentiallyHazardous": true,
+  "closeApproachDate": "2032-12-24",
+  "missDistanceKm": 9000000.0
+}
+
+### DELETE request to delete existing object
+DELETE localhost:8080/api/tracked-objects/2
